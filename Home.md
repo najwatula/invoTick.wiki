@@ -16,3 +16,7 @@ Products Form:
 
 Agents Form:  
 ![](https://github.com/najwatula/invoTick/blob/master/invoTick/ap/manual/images/agents.png)
+
+Admin Panel:  
+From the panel you can create as many domains as you want from a template of predefined database.  
+![](https://github.com/najwatula/invoTick/blob/master/invoTick/ap/manual/images/adminPanel.png)
