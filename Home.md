@@ -4,6 +4,10 @@
 Ticketing:  
 ![Ticketing](https://github.com/najwatula/invoTick/blob/master/invoTick/ap/manual/images/ticketing.png)
 
+Settings Form:  
+The first step to get started is to set the environment setting the values of the different parameters.  
+![](https://github.com/najwatula/invoTick/blob/master/invoTick/ap/manual/images/settings.png)
+
 Customers Form:  
 ![Customers Form](https://github.com/najwatula/invoTick/blob/master/invoTick/ap/manual/images/customers.png)
 
